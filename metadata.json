@@ -1,0 +1,5 @@
+
+{
+  "name": "AWS Autoscaling & DDoS Simulator",
+  "description": "A web application to visualize AWS Auto Scaling in action under a simulated DDoS attack. This app displays mock real-time metrics for CPU utilization, network traffic, and the number of active EC2 instances."
+}
